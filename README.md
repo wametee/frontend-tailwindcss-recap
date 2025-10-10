@@ -7,7 +7,7 @@
 
 **Senior Engineer Recommendation:** When you're bored or need a quick mental break, master CSS layouts with these interactive games:
 
-### 🐸 [Flexbox Froggy](https://flexboxfroggy.com/)
+### 🐸 🐸[Flexbox Froggy](https://flexboxfroggy.com/)
 Perfect for mastering flexbox fundamentals
 
 ### 🌱 [CSS Grid Garden](https://cssgridgarden.com/)
